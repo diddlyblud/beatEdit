@@ -1,0 +1,17 @@
+name: BeatEdit
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  BeatEdit:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.beatedit
+        INFOPLIST_KEY_CFBundleDisplayName: BeatEdit
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        SUPPORTED_INTERFACE_ORIENTATIONS: UIInterfaceOrientationPortrait
